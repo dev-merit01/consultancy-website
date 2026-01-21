@@ -1,0 +1,10 @@
+services:
+  - type: static_site
+    name: consultancy-website
+    repo: https://github.com/dev-merit01/consultancy-website.git
+    branch: main
+    env: node
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    plan: free
+    region: oregon
